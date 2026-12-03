@@ -56,6 +56,39 @@ const projects = [
     liveUrl: 'https://client-nu-coral.vercel.app/',
     featured: true,
   },
+  {
+    title: 'Quote Generator Free',
+    description:
+      'A web application that helps freelancers and small businesses create, customize, and download professional PDF quotations with automatic calculations.',
+    image: '/images/projects/qoute-generator.png',
+    technologies: [
+      'Astro',
+      'React',
+      'TypeScript',
+      'Tailwind CSS',
+      'PDF Generation',
+    ],
+    liveUrl: 'https://quotegeneratorfree.com/',
+    featured: true,
+  },
+  {
+    title: 'Gaming Center Management System',
+    description:
+      'A full-stack gaming center management application for tracking PC sessions, managing hourly billing, monitoring timers, and handling customer activities. Demo Login: Username: raiyan | Password: raiyan.',
+    image: '/images/projects/gaming-management-system.png',
+    technologies: [
+      'React',
+      'JavaScript',
+      'Node.js',
+      'Express.js',
+      'MongoDB',
+      'Mongoose',
+      'Tailwind CSS',
+      'JWT',
+    ],
+    liveUrl: 'https://gaming-managment-system-ewdh.vercel.app/',
+    featured: true,
+  },
 ]
 
 export { projects }
