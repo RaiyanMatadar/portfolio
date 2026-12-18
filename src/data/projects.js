@@ -1,5 +1,20 @@
 const projects = [
   {
+    title: 'Quote Generator Free',
+    description:
+      'A web application that helps freelancers and small businesses create, customize, and download professional PDF quotations with automatic calculations.',
+    image: '/images/projects/qoute-generator.png',
+    technologies: [
+      'Astro',
+      'React',
+      'TypeScript',
+      'Tailwind CSS',
+      'PDF Generation',
+    ],
+    liveUrl: 'https://quotegeneratorfree.com/',
+    featured: true,
+  },
+  {
     title: 'Chef Claude',
     description:
       'An AI-powered recipe application that generates recipes from user-provided ingredients using React, the Groq API, and LLaMA 3.3-70B.',
@@ -54,21 +69,6 @@ const projects = [
     ],
     githubUrl: 'https://github.com/RaiyanMatadar/payslipSync',
     liveUrl: 'https://client-nu-coral.vercel.app/',
-    featured: true,
-  },
-  {
-    title: 'Quote Generator Free',
-    description:
-      'A web application that helps freelancers and small businesses create, customize, and download professional PDF quotations with automatic calculations.',
-    image: '/images/projects/qoute-generator.png',
-    technologies: [
-      'Astro',
-      'React',
-      'TypeScript',
-      'Tailwind CSS',
-      'PDF Generation',
-    ],
-    liveUrl: 'https://quotegeneratorfree.com/',
     featured: true,
   },
   {
